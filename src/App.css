@@ -1,0 +1,114 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Georgia', serif;
+  background: #1a1a2e;
+  min-height: 100vh;
+  color: #e8e0d0;
+}
+
+.app {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.app-header h1 {
+  font-size: 2.8rem;
+  color: #f0c080;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.app-header p {
+  color: #a09080;
+  font-style: italic;
+}
+
+.form-box {
+  background: #16213e;
+  border: 1px solid #2a2a4a;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 32px;
+}
+
+.story-input {
+  width: 100%;
+  background: #0f0e17;
+  border: 1px solid #3a3a5a;
+  border-radius: 8px;
+  color: #e8e0d0;
+  font-family: 'Georgia', serif;
+  font-size: 1rem;
+  padding: 12px;
+  resize: vertical;
+  margin-bottom: 12px;
+}
+
+.story-input:focus { outline: none; border-color: #f0c080; }
+
+.error-msg { color: #e07070; font-size: 0.85rem; margin-bottom: 10px; }
+
+.empty-msg {
+  text-align: center;
+  color: #a09080;
+  font-style: italic;
+  margin-top: 40px;
+}
+
+.snippet-list h2 {
+  font-size: 1.2rem;
+  color: #f0c080;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #2a2a4a;
+  padding-bottom: 10px;
+}
+
+.snippet-card {
+  background: #16213e;
+  border: 1px solid #2a2a4a;
+  border-left: 4px solid #f0c080;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.card-number {
+  font-size: 0.75rem;
+  color: #f0c080;
+  margin-bottom: 8px;
+  font-family: monospace;
+}
+
+.snippet-text {
+  line-height: 1.7;
+  color: #d8d0c0;
+  margin-bottom: 14px;
+}
+
+.card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-family: 'Georgia', serif;
+  background: #f0c080;
+  color: #1a1a2e;
+  font-weight: bold;
+  transition: opacity 0.2s;
+}
+
+.btn:hover:not(:disabled) { opacity: 0.85; }
+.btn:disabled { opacity: 0.35; cursor: not-allowed; }
+.btn-secondary { background: #2a2a4a; color: #e8e0d0; }
+.btn-danger { background: #8b2020; color: #ffd0d0; }
